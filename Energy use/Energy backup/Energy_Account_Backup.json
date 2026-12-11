@@ -1,0 +1,64 @@
+{
+  "app": "Household Energy Account",
+  "version": 3,
+  "state": {
+    "entries": {
+      "aug": {
+        "e": 191,
+        "g": 17,
+        "status": "complete"
+      },
+      "sep": {
+        "e": 239,
+        "g": 30,
+        "status": "complete"
+      },
+      "oct": {
+        "e": 299,
+        "g": 46,
+        "status": "complete"
+      },
+      "jul": {
+        "e": 139,
+        "g": 15,
+        "status": "complete"
+      },
+      "nov": {
+        "e": 314,
+        "g": 146.27,
+        "status": "complete"
+      }
+    },
+    "payments": [
+      {
+        "amount": 228,
+        "date": "",
+        "description": "Previous advance · date not supplied"
+      },
+      {
+        "amount": 228,
+        "date": "",
+        "description": "Previous advance · date not supplied"
+      },
+      {
+        "amount": 180,
+        "date": "",
+        "description": "Previous advance · date not supplied"
+      },
+      {
+        "amount": 180,
+        "date": "",
+        "description": "Previous advance · date not supplied"
+      },
+      {
+        "amount": 180,
+        "date": "2026-11-28",
+        "description": "Supplier advance"
+      }
+    ],
+    "erate": "0.26697",
+    "grate": "1.43817",
+    "advance": "180",
+    "refund": "450"
+  }
+}
